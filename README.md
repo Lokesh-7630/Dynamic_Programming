@@ -159,6 +159,7 @@ This repo contains problems related to DP
 | [1732-find-the-highest-altitude](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1732-find-the-highest-altitude) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1992-find-all-groups-of-farmland](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/2029-stone-game-ix) |
 | [2256-minimum-average-difference](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/2295-replace-elements-in-an-array) |
@@ -299,6 +300,7 @@ This repo contains problems related to DP
 | [1254-number-of-closed-islands](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1254-number-of-closed-islands) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -347,6 +349,7 @@ This repo contains problems related to DP
 | [1254-number-of-closed-islands](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1254-number-of-closed-islands) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -431,6 +434,7 @@ This repo contains problems related to DP
 | [1260-shift-2d-grid](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1260-shift-2d-grid) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1631-path-with-minimum-effort](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Number Theory
