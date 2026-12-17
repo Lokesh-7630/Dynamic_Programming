@@ -180,6 +180,7 @@ This repo contains problems related to DP
 | [3731-find-missing-elements](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3826-minimum-partition-score](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3826-minimum-partition-score) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3903-smallest-stable-index-i) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -631,6 +632,7 @@ This repo contains problems related to DP
 | [0204-count-primes](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0204-count-primes) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3483-unique-3-digit-even-numbers) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Primality Test
 |  |
 | ------- |
