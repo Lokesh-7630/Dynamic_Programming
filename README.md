@@ -119,6 +119,7 @@ This repo contains problems related to DP
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0486-predict-the-winner) |
+| [0496-next-greater-element-i](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0518-coin-change-ii) |
 | [0525-contiguous-array](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0525-contiguous-array) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -459,6 +460,7 @@ This repo contains problems related to DP
 | [0424-longest-repeating-character-replacement](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0451-sort-characters-by-frequency) |
+| [0496-next-greater-element-i](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0525-contiguous-array) |
 | [0621-task-scheduler](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0621-task-scheduler) |
 | [0740-delete-and-earn](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0740-delete-and-earn) |
@@ -534,6 +536,7 @@ This repo contains problems related to DP
 ## Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1021-remove-outermost-parentheses](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -545,6 +548,7 @@ This repo contains problems related to DP
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2104-sum-of-subarray-ranges](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/2104-sum-of-subarray-ranges) |
