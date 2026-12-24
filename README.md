@@ -13,6 +13,7 @@ This repo contains problems related to DP
 | [0096-unique-binary-search-trees](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -716,4 +717,8 @@ This repo contains problems related to DP
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/1352-product-of-the-last-k-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Lokesh-7630/Dynamic_Programming/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
